@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Bus Running Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-layer">
+            <div id="hud" class="hidden">
+                <div class="hud-item">SCORE: <span id="scoreDisplay" style="color: #FFD700;">0</span></div>
+                <div class="hud-item">PASSENGERS: <span id="passengerDisplay" style="color: #00FF00;">0</span></div>
+            </div>
+
+            <div id="startScreen" class="overlay screen">
+                <h1>BUS RUNNER</h1>
+                <p>Use Left/Right Arrows or Tap Sides of Screen to steer.</p>
+                <p>Avoid cars! Pick up passengers (green bubbles)!</p>
+                <button id="startBtn" class="btn">START ENGINE</button>
+            </div>
+
+            <div id="gameOverScreen" class="overlay screen hidden">
+                <h2>CRASHED!</h2>
+                <p>Final Score: <span id="finalScoreDisplay" style="color: #FFD700;">0</span></p>
+                <p>Passengers Saved: <span id="finalPassengerDisplay" style="color: #00FF00;">0</span></p>
+                <button id="restartBtn" class="btn">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
